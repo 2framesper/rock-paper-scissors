@@ -73,11 +73,12 @@ function playGame(){
 
     if (humanScore > computerScore) {
         console.log("Wow, you won the game!");
-    } else {
+    } else if (humanScore < computerScore){
         console.log("Damn, you lost");
+    } else {
+        console.log("Looks like it's a tie")
     }
 }
 
-
-// tests
+// This runs the game
 playGame()
